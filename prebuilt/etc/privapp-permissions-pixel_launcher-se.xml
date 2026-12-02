@@ -26,5 +26,6 @@
         <permission name="android.permission.STOP_APP_SWITCHES"/>
         <permission name="android.permission.WRITE_SECURE_SETTINGS"/>
         <permission name="com.google.pixel.exo.PUSH_STREAMING_CONTENT"/>
+        <permission name="com.libremobileos.permission.START_FREEFORM"/>
     </privapp-permissions>
 </permissions>
